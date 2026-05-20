@@ -174,9 +174,7 @@ def fig_layout(fig, title="", height=380):
 # SIDEBAR
 # ─────────────────────────────────────────────
 with st.sidebar:
-    st.image("https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Go-e_Logo.svg/320px-Go-e_Logo.svg.png",
-             width=110, use_container_width=False)
-    st.markdown("### ⚡ go-e Market Intel")
+    st.markdown("### go-e Market Intel")
     st.caption("BEV & Charger Order Analysis · Jan 2022 – Apr 2026")
     st.divider()
 
