@@ -1,7 +1,7 @@
 """
 go-e Market Intelligence Dashboard
 Streamlit app — BEV & Charger Order Seasonal Analysis
-Run: streamlit run goe_market_dashboard.py
+Run: streamlit run stream.py
 
 Requirements:
     pip install streamlit plotly pandas openpyxl numpy
